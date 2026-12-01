@@ -14,4 +14,4 @@ See live versions linked below:
 
 My first projects are public in [Football-Analytics](https://github.com/derek-chui/Football-Analytics) which went along with my posts on [Twitter](https://x.com/thatderekchui)
 
-More at [derekchui.com](https://derekchui.com)
+More on [derekchui.com](https://derekchui.com)
