@@ -1,14 +1,7 @@
 [derekchui.com](https://derekchui.com)
 
 - Computer Science and Engineering at Santa Clara University with research in real time sporting intelligence
-- Football data engineering across every level of the US soccer pyramid and beyond
-  - Red Bull New York
-  - Bolton Wanderers
-  - San Jose Earthquakes
-  - Oakland Roots
-  - Spokane Velocity
-  - USL
-  - Santa Clara University Men's and Women's Soccer
+- Football data engineering across every level of the US soccer pyramid and beyond<br><sub>Red Bull New York, Bolton Wanderers, San Jose Earthquakes, Oakland Roots, Spokane Velocity, USL, Santa Clara University Men's and Women's Soccer</sub>
 
 Most of my recent code is private as it involves club, league and provider data or ongoing research. See live versions linked below:
 
@@ -18,4 +11,5 @@ Most of my recent code is private as it involves club, league and provider data 
 - [usl2w.com](https://usl2w.com/): USL League Two Western Conference analytics built on Spiideo and Praxis data
 
 My first projects are public in [Football-Analytics](https://github.com/derek-chui/Football-Analytics), which went along with my posts on [X](https://x.com/thatderekchui)
+
 More at [derekchui.com](https://derekchui.com)
