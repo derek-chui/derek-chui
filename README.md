@@ -8,7 +8,7 @@ Most of my recent code is private as it involves club, league and provider data 
 See live versions linked below:
 
 - [PitchLink](https://derekchui.com/pitchlink/): match film to tracking data to insights (complemented by the [passing options explorer](https://derekchui.com/passing-options/) on SkillCorner tracking)
-- [pathway.football](https://pathway.football/): college scouting platform with opponent adjusted ratings and pro careers, used across the US soccer pyramid from MLS to USL to college
+- [pathway.football](https://pathway.football/): college scouting platform with opponent adjusted ratings used across the US soccer pyramid
 - [matchdays.app](https://matchdays.app/about): Hudl Wyscout, Catapult and VALD in one platform for NCAA and USL staff
 - [usl2w.com](https://usl2w.com/): USL League Two Western Conference analytics built on Spiideo and Praxis data
 
