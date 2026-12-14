@@ -1,7 +1,7 @@
 [derekchui.com](https://derekchui.com)
 
 - Computer Science and Engineering at Santa Clara University with research in real time sporting intelligence
-- Football data engineering across every level of the US soccer pyramid and beyond<br><sub>Red Bull New York, Bolton Wanderers, San Jose Earthquakes, Oakland Roots, Spokane Velocity, USL, Santa Clara University Men's and Women's Soccer</sub>
+- Football data science and engineering across every level of the US soccer pyramid and beyond<br><sub>Red Bull New York, Bolton Wanderers, San Jose Earthquakes, Oakland Roots, Spokane Velocity, USL, Santa Clara University Men's and Women's Soccer</sub>
 
 Most of my recent code is private as it involves club, league and provider data or ongoing research
 
